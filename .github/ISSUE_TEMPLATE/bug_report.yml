@@ -1,0 +1,30 @@
+name: Bug report
+description: Report something that is not working as expected.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please avoid posting private farm, account, or location information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did Fieldwise show instead?
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location or saved city
+      description: Share only a public city or town name.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Firefox on Android
+  - type: textarea
+    id: context
+    attributes:
+      label: Steps or screenshot
+      description: Add simple steps to reproduce the issue. A screenshot is helpful for visual bugs.

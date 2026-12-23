@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If Fieldwise helps your work, please cite the repository."
+title: "Fieldwise: weather for the work ahead"
+authors:
+  - family-names: Raman
+    given-names: "Ayush Ashutosh"
+    affiliation: "SRM Institute of Science and Technology"
+repository-code: "https://github.com/aayushraman07/fieldwise-weather-planner"
+license: MIT
+version: 1.0.0
