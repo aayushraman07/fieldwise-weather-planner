@@ -17,7 +17,7 @@ An open, lightweight field planner that turns a seven-day forecast into a few si
 
 </div>
 
-## Why Fieldwi
+## Why Fieldwise
 
 Forecasts are easier to act on when the useful parts are together. Fieldwise puts rain, heat and reference evapotranspiration into a simple seven-day view for growers and other people planning work outdoors. It is designed to be quick to read, usable on a phone, and transparent about where its signals come from.
 
